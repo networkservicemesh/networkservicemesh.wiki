@@ -29,4 +29,4 @@ Technical Demonstrations
 
 How tos
 -------
-* [Install and run NSM on GKE](../howtos/nsmongke.md)
+* [Install and run NSM on GKE](https://github.com/ligato/networkservicemesh/wiki/NSM-on-GKE)
