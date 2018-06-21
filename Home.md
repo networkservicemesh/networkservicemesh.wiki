@@ -26,3 +26,7 @@ Technical Demonstrations
 ------------------------
 * TODO - Adding a new interface
 * TODO - VPN Gateway
+
+How tos
+-------
+* [Install and run NSM on GKE](../howtos/nsmongke.md)
