@@ -30,3 +30,4 @@ Technical Demonstrations
 How tos
 -------
 * [Install and run NSM on GKE](https://github.com/ligato/networkservicemesh/wiki/NSM-on-GKE)
+* [Gettting a Namespace from inside a Pod](https://github.com/ligato/networkservicemesh/wiki/Getting-a-namespace-from-inside-a-Pod)
