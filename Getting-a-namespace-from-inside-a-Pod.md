@@ -13,3 +13,5 @@ in /var/run/netns
 
 Note: For some versions of docker they put this directory in /var/run/docker/netns
 
+[Example of how to get netns inode from inside the container written in Go without privilege](https://github.com/edwarnicke/goscratch/blob/master/netnsinode/main.go)
+
