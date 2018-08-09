@@ -33,10 +33,28 @@ However, with CentOS, this reports the error
     [  200.565713] i40e 0000:02:00.1: not enough MMIO resources for SR-IOV
     [  200.571986] i40e 0000:02:00.1: Failed to enable SR-IOV: -12
 
-when you try and create VFs on eno2.  [Here's a problem report for this problem](https://access.redhat.com/solutions/37376) though whether this is precisely the reason for and the solution to the problem is unclear.
+when you try and create VFs on eno2.
 
-(Also, when I started this VM, it didn't set up the bond with both links.)
+Ubuntu reports something slightly different:
+
+    [  217.562231] i40e 0000:02:00.1: Allocating 2 VFs.
+    [  217.562234] i40e 0000:02:00.1: can't enable 2 VFs (bus 03 out of range of [bus 02])
+    [  217.569907] i40e 0000:02:00.1: Failed to enable SR-IOV: -12
+
+I think we're looking at a BIOS problem with SRIOV in this instance.
+
+(Also, when I started this VM with either OS, it didn't set up the bond with both links.)
 
 ## `c2.medium.x86`
 
 This has Mellanox ConnectX-4 class NICs in, which support SRIOV with up to 8 VFs (_someone should double-check this_).
+
+## `t1.small.x86`
+
+This is a very small instance with igb 1G links.  igb is an old, old Intel chipset, but it was a very early SRIOV supporting implementation.
+
+It has two interfaces, bonded, so the 'pop out of bond' trick above should be used.  However, the igb driver has been started without a max_vfs setting, so the system needs rebooting with a line in `/etc/modules/igb.conf`:
+
+    options igb max_vfs=16
+
+(_TODO test_)
