@@ -35,4 +35,4 @@ How tos
 Working Documentation
 ---------------------
 
-* [Experiences with physical hardware testing on packet.net](https://github.com/ligato/networkservicemesh/wiki/NSM-Packet-Physical)
+* [Experiences with physical hardware testing on packet.net](https://github.com/ligato/networkservicemesh/wiki/Experiences-running-hardware-tests-using-packet.net)
