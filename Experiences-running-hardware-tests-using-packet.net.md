@@ -57,4 +57,4 @@ It has two interfaces, bonded, so the 'pop out of bond' trick above should be us
 
     options igb max_vfs=16
 
-(_TODO test_)
+Even with this, I've had no success actually creating the VFs on this interface. I'm not clear on the precise issue.
