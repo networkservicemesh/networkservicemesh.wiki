@@ -31,6 +31,7 @@ How tos
 -------
 * [Install and run NSM on GKE](https://github.com/ligato/networkservicemesh/wiki/NSM-on-GKE)
 * [Getting a Namespace from inside a Pod](https://github.com/ligato/networkservicemesh/wiki/Getting-a-namespace-from-inside-a-Pod)
+* [Setting up packet.net server to run sriov controller](https://github.com/ligato/networkservicemesh/wiki/Steps-to-start-sriov-controller-in-packet.net-env)
 
 Working Documentation
 ---------------------
