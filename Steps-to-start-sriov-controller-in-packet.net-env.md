@@ -1,6 +1,8 @@
 Note: Tested on Centos 7.5 with 2 Mellanox SRIOV capable adpters.
+```
 01:00.0 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
 01:00.1 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
+```
 
 1. Enable SRIOV support in BIOS (I used server serial console connection to change server's bios settings).
 2. Update OS (optional)
