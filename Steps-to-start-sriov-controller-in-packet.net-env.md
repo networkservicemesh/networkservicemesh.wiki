@@ -16,7 +16,7 @@ ONBOOT=yes
 HWADDR=ec:0d:9a:c0:05:39
 BOOTPROTO=none
 ```
-   4.1 Restart networking `systemctl restart network`
+   * Restart networking `systemctl restart network`
 5. Enable VFs for the link which was removed from the bundle:
 ```
 num_vf_enabled=8
