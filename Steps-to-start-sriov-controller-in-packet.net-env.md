@@ -126,7 +126,7 @@ Name:               sbezverk-srv-01
 Addresses:
   InternalIP:  10.99.211.129
   Hostname:    sbezverk-srv-01
-Capacity:                                 < -------------------------- See sriov prefixed
+Capacity:                             < -------------------------- See sriov prefixed
  cpu:                                 48
  ephemeral-storage:                   112766084Ki
  hugepages-1Gi:                       4Gi
@@ -136,7 +136,7 @@ Capacity:                                 < -------------------------- See sriov
  networkservicemesh.io/sriov-vlan10:  2
  networkservicemesh.io/sriov-vlan20:  2
  pods:                                110
-Allocatable:                              < -------------------------- See sriov prefixed
+Allocatable:                          < -------------------------- See sriov prefixed
  cpu:                                 48
  ephemeral-storage:                   103925222843
  hugepages-1Gi:                       4Gi
