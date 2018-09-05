@@ -1,4 +1,4 @@
-Note: Tested on Centos 7.5 with 2 Mellanox SRIOV capable adpters.
+**Note:** Tested on Centos 7.5 with 2 Mellanox SRIOV capable adapters.
 ```
 01:00.0 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
 01:00.1 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
@@ -23,12 +23,12 @@ num_vf_enabled=8
 dev=enp1s0f1
 echo $num_vf_enabled > /sys/class/net/$dev/device/sriov_numvfs
 ```
-6. Install kubernetes, follow this steps:
+6. Install kubernetes, following these steps:
 https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/
 
-7. Clone networkservicemesh repo and build nsm-generate-sriov-configmap
+7. Clone networkservicemesh repo and build `nsm-generate-sriov-configmap` binary
 ```
-cd cmd/nsm-generate-sriov-configmap
+cd ./cmd/nsm-generate-sriov-configmap
 go build
 ```
 8. Run `nsm-generate-sriov-configmap` to discover all VFs available on the local host, bind them to vfio driver and to generate configmap.
@@ -38,7 +38,7 @@ go build
 where `--kubeconfig` points to kubeconfig file generated during installation on the cluster
 the configmap name follows this format: nsm-sriov-configmap-{hostname}.yaml
 
-9. Edit configmap's networkService: networkservicemesh.io/sriov-{name of network service} to assign VF to corresponding network services. Please keep sriov- prefix for network services. Do not change any other fields.
+9. Edit configmap's networkService: `networkservicemesh.io/sriov-{name of network service}` to assign VF to a corresponding network service. Please keep `sriov-` prefix for network services. Do not change any other fields.
 ```
 apiVersion: v1
 data:
@@ -96,9 +96,11 @@ metadata:
   labels:
     networkservicemesh.io/sriov: config
     networkservicemesh.io/sriov-node-name: sbezverk-srv-01
-  name: nsm-sriov-vf-list
+  name: nsm-sriov-vf-list-sbezverk-srv-01
   namespace: default
 ```
+**Note:** Configmap is server specific, each server might have a different SRIOV configuration and an individual configmap must be created.
+
 10. Instantiate configmap object by running:
 ```
 kubectl create -f nsm-sriov-configmap-{your hostname}.yaml
