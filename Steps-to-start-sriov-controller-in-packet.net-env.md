@@ -5,6 +5,8 @@
 ```
 
 1. Enable SRIOV support in BIOS (I used server serial console connection to change server's bios settings).
+   * BIOS version 1.3.6
+   * Location: `System BIOS settings/Integrated Devices/SRIOV Global Enable`
 2. Update OS (optional)
 3. Add grub2 boot command line `amd_iommu=on iommu=pt` if server platform is Intel and not AMD as in this specific case, change `amd_iommu` for `intel_iommu`
    * Run `grub2-mkconfig -o /boot/grub2/grub.cfg`
