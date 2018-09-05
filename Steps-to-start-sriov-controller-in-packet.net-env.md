@@ -7,8 +7,8 @@ Note: Tested on Centos 7.5 with 2 Mellanox SRIOV capable adpters.
 1. Enable SRIOV support in BIOS (I used server serial console connection to change server's bios settings).
 2. Update OS (optional)
 3. Add grub2 boot command line `amd_iommu=on iommu=pt` if server platform is Intel and not AMD as in my case, change `amd_iommu` for `intel_iommu`
-   3.1 Run `grub2-mkconfig -o /boot/grub2/grub.cfg`
-   3.2 Reboot the server.
+   * Run `grub2-mkconfig -o /boot/grub2/grub.cfg`
+   * Reboot the server.
 4. Remove one of bundle member from the bundle. (I edited `/etc/sysconfig/network-scripts/ifcfg-enp1s0f1`)
 ```
 DEVICE=enp1s0f1
