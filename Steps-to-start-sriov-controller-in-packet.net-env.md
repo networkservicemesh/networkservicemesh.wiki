@@ -1,4 +1,4 @@
-**Note:** Tested on Centos 7.5 with 2 Mellanox SRIOV capable adapters.
+**Note:** Tested on Centos 7.5 with 2 Mellanox SRIOV capable adapters packet.net server flavor `c2.medium.x86`.
 ```
 01:00.0 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
 01:00.1 Ethernet controller: Mellanox Technologies MT27710 Family [ConnectX-4 Lx]
