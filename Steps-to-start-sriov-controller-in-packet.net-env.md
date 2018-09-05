@@ -33,7 +33,7 @@ https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/
 cd ./cmd/nsm-generate-sriov-configmap
 go build
 ```
-**Note:** This step requires `golang` installed and functional for golang installation instruction please see this link: [Installation instruction](https://golang.org/doc/install)
+**Note:** This step requires `golang` installed and functional, for `golang`'s installation instructions please see this link: [Installation instruction](https://golang.org/doc/install)
 
 8. Run `nsm-generate-sriov-configmap` to discover all VFs available on the local host, bind them to vfio driver and to generate configmap.
 ```
